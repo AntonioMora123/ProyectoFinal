@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Restaurante - Login</title>
+    <link rel="stylesheet" href="../src/css/common.css">
+    <link rel="stylesheet" href="../src/css/login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo-section">
+                <h1>🍽️ Restaurant Manager</h1>
+                <p>Sistema de Gestión</p>
+            </div>
+
+            <!-- Formulario de Login -->
+            <form id="loginForm" class="auth-form active">
+                <h2>Iniciar Sesión</h2>
+                
+                <div class="form-group">
+                    <label for="loginEmail">Correo Electrónico</label>
+                    <input 
+                        type="email" 
+                        id="loginEmail" 
+                        placeholder="ejemplo@correo.com" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Contraseña</label>
+                    <input 
+                        type="password" 
+                        id="loginPassword" 
+                        placeholder="••••••••" 
+                        required
+                    >
+                </div>
+
+                <div id="loginError" class="error-message"></div>
+
+                <button type="submit" class="btn-primary">Iniciar Sesión</button>
+
+                <div class="form-footer">
+                    <p>¿No tienes cuenta? 
+                        <a href="#" id="showRegister">Regístrate aquí</a>
+                    </p>
+                </div>
+            </form>
+
+            <!-- Formulario de Registro -->
+            <form id="registerForm" class="auth-form">
+                <h2>Registro de Empleado</h2>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="registerNombre">Nombre *</label>
+                        <input 
+                            type="text" 
+                            id="registerNombre" 
+                            placeholder="Juan" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerApellido">Apellido</label>
+                        <input 
+                            type="text" 
+                            id="registerApellido" 
+                            placeholder="Pérez"
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerEmail">Correo Electrónico *</label>
+                    <input 
+                        type="email" 
+                        id="registerEmail" 
+                        placeholder="ejemplo@correo.com" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="registerTelefono">Teléfono</label>
+                    <input 
+                        type="tel" 
+                        id="registerTelefono" 
+                        placeholder="1234567890"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPuesto">Puesto</label>
+                    <input 
+                        type="text" 
+                        id="registerPuesto" 
+                        placeholder="Mesero, Cocinero, etc."
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPassword">Contraseña *</label>
+                    <input 
+                        type="password" 
+                        id="registerPassword" 
+                        placeholder="Mínimo 6 caracteres" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPasswordConfirm">Confirmar Contraseña *</label>
+                    <input 
+                        type="password" 
+                        id="registerPasswordConfirm" 
+                        placeholder="Repite la contraseña" 
+                        required
+                    >
+                </div>
+
+                <div id="registerError" class="error-message"></div>
+
+                <button type="submit" class="btn-primary">Registrarse</button>
+
+                <div class="form-footer">
+                    <p>¿Ya tienes cuenta? 
+                        <a href="#" id="showLogin">Inicia sesión aquí</a>
+                    </p>
+                </div>
+            </form>
+
+            <div class="loader" id="loader"></div>
+        </div>
+    </div>
+
+    <script src="../src/js/utils/constants.js"></script>
+    <script src="../src/js/login.js"></script>
+</body>
+</html>

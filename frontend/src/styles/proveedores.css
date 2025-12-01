@@ -1,0 +1,42 @@
+/* This file contains CSS styles specific to the proveedores page. */ 
+
+.proveedores-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.proveedores-header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.proveedores-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.proveedores-item {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.proveedores-item:hover {
+    background-color: #f1f1f1;
+}
+
+.proveedores-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.proveedores-button:hover {
+    background-color: #0056b3;
+}

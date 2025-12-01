@@ -1,0 +1,183 @@
+.notificaciones-container {
+  position: relative;
+}
+
+.notificaciones-badge {
+  position: relative;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 8px;
+  transition: transform 0.2s;
+}
+
+.notificaciones-badge:hover {
+  transform: scale(1.1);
+}
+
+.badge-contador {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #ff4444;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: bold;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.notificaciones-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 400px;
+  max-height: 500px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.notificaciones-header {
+  padding: 15px;
+  background: #C41E3A;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notificaciones-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.btn-marcar-todas {
+  background: white;
+  color: #C41E3A;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background 0.3s;
+}
+
+.btn-marcar-todas:hover {
+  background: #f0f0f0;
+}
+
+.notificaciones-lista {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.sin-notificaciones {
+  padding: 40px 20px;
+  text-align: center;
+  color: #666;
+}
+
+.notificacion-item {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  transition: background 0.2s;
+}
+
+.notificacion-item:hover {
+  background: #f9f9f9;
+}
+
+.notif-contenido {
+  flex: 1;
+}
+
+.notif-contenido h4 {
+  margin: 0 0 8px 0;
+  font-size: 0.95rem;
+  color: #2C1810;
+}
+
+.notif-contenido p {
+  margin: 0 0 8px 0;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.notif-fecha {
+  color: #999;
+  font-size: 0.75rem;
+}
+
+.btn-marcar-leida {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+  flex-shrink: 0;
+}
+
+.btn-marcar-leida:hover {
+  background: #45a049;
+}
+
+.btn-marcar-leida:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Prioridades */
+.prioridad-urgente {
+  border-left: 4px solid #ff0000;
+  background: #fff0f0;
+}
+
+.prioridad-alta {
+  border-left: 4px solid #ff9800;
+  background: #fff8f0;
+}
+
+.prioridad-media {
+  border-left: 4px solid #2196f3;
+  background: #f0f8ff;
+}
+
+.prioridad-baja {
+  border-left: 4px solid #4caf50;
+  background: #f0fff0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .notificaciones-menu {
+    width: 100vw;
+    max-width: 100%;
+    right: -10px;
+  }
+}

@@ -1,0 +1,70 @@
+/* This file contains CSS styles specific to the recetas page. */
+
+/* Estilos para ingredientes */
+.ingredientes-lista {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.ingrediente-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.ingrediente-item span {
+  flex: 1;
+}
+
+.btn-delete-small {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-delete-small:hover {
+  background: #c82333;
+}
+
+.receta-detalle .form-group {
+  margin-bottom: 15px;
+}
+
+.receta-detalle label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.receta-detalle p {
+  margin: 0;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.btn-info {
+  background: #17a2b8;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.btn-info:hover {
+  background: #138496;
+}

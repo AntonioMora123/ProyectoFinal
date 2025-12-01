@@ -1,0 +1,66 @@
+body {
+      background: #912f14;
+background: linear-gradient(90deg,rgba(145, 47, 20, 1) 0%, rgba(153, 40, 28, 1) 50%, rgba(173, 21, 21, 1) 98%, rgba(110, 40, 19, 1) 100%);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.header {
+    background: linear-gradient(135deg, #C41E3A 0%, #8B0000 100%);
+    color: #FFD700;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dashboard {
+    margin: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(139, 0, 0, 0.2);
+}
+
+.dashboard h1 {
+    color: #8B0000;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.dashboard .button {
+    background: linear-gradient(135deg, #C41E3A 0%, #8B0000 100%);
+    color: #FFD700;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(139, 0, 0, 0.3);
+}
+
+.dashboard .button:hover {
+    background: linear-gradient(135deg, #8B0000 0%, #660000 100%);
+    color: #FFFFFF;
+    box-shadow: 0 6px 15px rgba(139, 0, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background: linear-gradient(135deg, #2C1810 0%, #1A0F08 100%);
+    color: #FFD700;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+}

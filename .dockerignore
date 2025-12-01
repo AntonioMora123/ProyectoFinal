@@ -1,0 +1,13 @@
+**/node_modules
+**/npm-debug.log
+**/.git
+**/.gitignore
+**/*.md
+**/.vscode
+**/.DS_Store
+**/.env.local
+**/.env.*.local
+**/dist
+**/build
+**/coverage
+**/package-lock.json

@@ -1,0 +1,50 @@
+/* CSS styles specific to the empleados page */ 
+
+.empleados-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.empleados-header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.empleados-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.empleados-item {
+    padding: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.empleados-item:hover {
+    background-color: #f1f1f1;
+}
+
+.empleados-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.empleados-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.empleados-button.edit {
+    background-color: #007bff;
+    color: white;
+}
+
+.empleados-button.delete {
+    background-color: #dc3545;
+    color: white;
+}
